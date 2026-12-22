@@ -1,7 +1,7 @@
 /* Hält nur die App selbst offline bereit. Wetterdaten kommen immer frisch aus dem Netz,
    damit nie veraltete Werte oder Warnungen als aktuell erscheinen. */
-const CACHE = 'wetter-v1';
-const SHELL = ['./', 'manifest.webmanifest', 'icon-180.png', 'icon-192.png', 'icon-512.png'];
+const CACHE = 'wetter-v2';
+const SHELL = ['./', 'manifest.webmanifest', 'fonts/figtree-latin.woff2', 'icon-180.png', 'icon-192.png', 'icon-512.png'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));
