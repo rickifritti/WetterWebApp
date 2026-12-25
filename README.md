@@ -119,3 +119,7 @@ Gemerkte Orte und die Angaben zum Balkonkraftwerk bleiben im Browser gespeichert
 - Bei Unwetter gelten die amtlichen Warnungen auf [dwd.de](https://www.dwd.de/warnungen).
 
 Die Bilder zeigen die echte App mit erfundenen Wetterdaten. Karten: OpenFreeMap, © OpenMapTiles, Daten von OpenStreetMap.
+
+## Lizenz
+
+[MIT](LICENSE). Die Schrift Figtree steht unter der [SIL Open Font License](fonts/OFL.txt).
