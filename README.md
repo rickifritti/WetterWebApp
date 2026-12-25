@@ -12,6 +12,8 @@ Wetter für Deutschland im Browser: Vorhersage, Regenradar, Warnungen, Luftquali
 
 Die Kante des vorderen Hügels zeigt die Temperatur der nächsten 24 Stunden. Zieh darüber, und du reist durch den Tag: Sonne und Mond wandern, Wolken ziehen auf, es regnet oder schneit, und nachts geht im Haus das Licht an. Der Knopf **24 Stunden abspielen** macht das von allein.
 
+Hügel, Wolken und Sterne liegen in Ebenen, die sich mit der Maus oder beim Neigen des Handys gegeneinander verschieben. Das Licht des Himmels scheint durch die Glaskarten der ganzen Seite.
+
 Der Himmel richtet sich nach Messwerten und Vorhersage. Der Mond hat die richtige Phase, und die Windräder drehen sich so schnell, wie der Wind weht. Unter **Himmel testen** am Seitenende lassen sich alle Wetterlagen durchschalten.
 
 | Sonnenuntergang | Gewitter |
@@ -28,7 +30,7 @@ Der Himmel richtet sich nach Messwerten und Vorhersage. Der Mond hat die richtig
 - **Auf einen Blick:** Regen, passende Kleidung, beste Zeit draußen und Hinweise auf Wind, Frost oder Hitze
 - **Vorhersage** für die nächsten Tage. Ein Klick auf einen Tag klappt seine Stunden auf.
 - **Regenradar** im Umkreis von 100 km und **Wetterwarnungen** des Deutschen Wetterdienstes
-- **Messwerte** der nächsten Station mit Windrose, Sonnenbogen und Mondphase, auch als Tabelle, JSON oder CSV
+- **Messwerte** der nächsten Station mit strömendem Windkompass, Sonnenbogen und Mond in seiner echten Phase, auch als Tabelle, JSON oder CSV
 - **Luftqualität** mit Karte und Verlauf über 24 Stunden, dazu **UV-Index und Pollenflug**
 - **Balkonkraftwerk:** geschätzter Ertrag, passend zu Leistung, Ausrichtung, Neigung und Schatten
 - **Rückblick** auf die letzten 30 Tage und Ausblick auf die nächsten 7 Tage
@@ -43,7 +45,7 @@ Der Himmel richtet sich nach Messwerten und Vorhersage. Der Mond hat die richtig
 
 | Tage und Regenradar | Messwerte |
 |---|---|
-| <img src="docs/bilder/tage.webp" alt="Tagesliste mit aufgeklappten Stunden, daneben das Regenradar um Berlin"> | <img src="docs/bilder/messwerte.webp" alt="Kacheln für Wind, Sonne, Mond, Luftfeuchte, Luftdruck, Niederschlag und Sichtweite"> |
+| <img src="docs/bilder/tage.webp" alt="Tagesliste mit aufgeklappten Stunden, daneben das Regenradar um Berlin"> | <picture><source media="(prefers-color-scheme: dark)" srcset="docs/bilder/messwerte-dunkel.webp"><img src="docs/bilder/messwerte.webp" alt="Kacheln für Wind, Sonne, Mond, Luftfeuchte, Luftdruck, Niederschlag und Sichtweite"></picture> |
 
 | Luftqualität | Rückblick |
 |---|---|
@@ -59,7 +61,7 @@ Der Himmel richtet sich nach Messwerten und Vorhersage. Der Mond hat die richtig
 2. Auf **Teilen** tippen und **Zum Home-Bildschirm** wählen.
 3. Mit **Hinzufügen** bestätigen.
 
-Danach startet sie im Vollbild mit eigenem Icon.
+Danach startet sie im Vollbild mit eigenem Icon. Mit dem Knopf **Neigen** erlaubst du, dass die Landschaft auf Bewegungen des iPhones reagiert.
 
 <p>
   <img src="docs/bilder/iphone-start.webp" width="30%" alt="Startseite auf dem iPhone">
@@ -112,7 +114,7 @@ Die Schrift [Figtree](https://github.com/erikdkennedy/figtree) liegt im Ordner `
 
 ## Datenschutz
 
-Gemerkte Orte und die Angaben zum Balkonkraftwerk bleiben im Browser gespeichert. Suchbegriffe und Koordinaten gehen an die oben genannten Dienste, damit sie die passenden Daten liefern können. Es gibt kein Tracking und keine Cookies. Die App unter `github.io` liegt bei GitHub, Karten und MapLibre kommen von OpenFreeMap und jsDelivr. Diese Anbieter sehen wie bei jeder Website deine IP-Adresse.
+Gemerkte Orte und die Angaben zum Balkonkraftwerk bleiben im Browser gespeichert. Die Neigung des Handys wird nur für die Bewegung der Landschaft genutzt und nirgendwohin gesendet. Suchbegriffe und Koordinaten gehen an die oben genannten Dienste, damit sie die passenden Daten liefern können. Es gibt kein Tracking und keine Cookies. Die App unter `github.io` liegt bei GitHub, Karten und MapLibre kommen von OpenFreeMap und jsDelivr. Diese Anbieter sehen wie bei jeder Website deine IP-Adresse.
 
 ## Bekannte Grenzen
 
