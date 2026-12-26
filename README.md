@@ -1,73 +1,58 @@
-<img src="icon-180.png" width="90" alt="App-Icon">
+<div align="center">
+
+<img src="icon-180.png" width="96" alt="App-Icon">
 
 # WetterWebApp
 
-Wetter für Deutschland im Browser: Vorhersage, Regenradar, Warnungen, Luftqualität und mehr. Ohne Installation, ohne Konto, ohne Werbung. Auf dem iPhone liegt sie wie eine App auf dem Home-Bildschirm.
+**Das Wetter für Deutschland als Landschaft, durch die du reisen kannst.**<br>Vorhersage, Regenradar, Warnungen und Luftqualität direkt im Browser. Ohne Konto, ohne Werbung.
 
-**[App öffnen](https://rickifritti.github.io/WetterWebApp/)** · [Auf dem iPhone installieren](#auf-dem-iphone-installieren) · [Auf den eigenen Webserver bringen](#auf-den-eigenen-webserver-bringen) · [Versionen](https://github.com/rickifritti/WetterWebApp/releases)
+### [▶ App öffnen](https://rickifritti.github.io/WetterWebApp/)
 
-<img src="docs/bilder/zeitreise.webp" alt="Der Regler wandert über den Hügel: Die Sonne geht unter, der Mond zieht vorbei, nach einem sonnigen Morgen kommt ein Gewitter">
+[iPhone](#auf-dem-iphone) · [Selbst hosten](#auf-den-eigenen-webserver-bringen) · [Datenquellen](#datenquellen) · [Versionen](https://github.com/rickifritti/WetterWebApp/releases)
+
+<a href="https://rickifritti.github.io/WetterWebApp/"><img src="docs/bilder/zeitreise.webp" alt="Der Regler wandert über den Hügel: Die Sonne geht unter, der Mond zieht vorbei, nach einem sonnigen Morgen kommt ein Gewitter"></a>
+
+</div>
 
 ## Die Landschaft ist die Vorhersage
 
-Die Kante des vorderen Hügels zeigt die Temperatur der nächsten 24 Stunden. Zieh darüber, und du reist durch den Tag: Sonne und Mond wandern, Wolken ziehen auf, es regnet oder schneit, und nachts geht im Haus das Licht an. Der Knopf **24 Stunden abspielen** macht das von allein.
+Die leuchtende Kante des Hügels ist die Temperatur der nächsten 24 Stunden. Zieh darüber und reise durch den Tag, oder lass ihn mit **24 Stunden abspielen** von allein ablaufen.
 
-Hügel, Wolken und Sterne liegen in Ebenen, die sich mit der Maus oder beim Neigen des Handys gegeneinander verschieben. Das Licht des Himmels scheint durch die Glaskarten der ganzen Seite.
+Was du siehst, passt zum Wetter: Die Windräder drehen sich so schnell, wie der Wind weht, der Mond hat seine echte Phase, und nachts geht im Haus das Licht an.
 
-Der Himmel richtet sich nach Messwerten und Vorhersage. Der Mond hat die richtige Phase, und die Windräder drehen sich so schnell, wie der Wind weht. Unter **Himmel testen** am Seitenende lassen sich alle Wetterlagen durchschalten.
+<img src="docs/bilder/wetterlagen.webp" alt="Dieselbe Landschaft bei Gewitter, Schnee, in der Weihnachtsnacht mit Vollmond und bei Sonnenuntergang">
 
-| Sonnenuntergang | Gewitter |
-|---|---|
-| <img src="docs/bilder/himmel-sonnenuntergang.webp" alt="Abendhimmel mit rosa Wolken über den Hügeln"> | <img src="docs/bilder/himmel-gewitter.webp" alt="Dunkle Wolken mit Regen, Wind und Blitz"> |
+Alle Wetterlagen kannst du unter **Himmel testen** am Seitenende durchschalten.
 
-| Schnee | Weihnachtszeit |
-|---|---|
-| <img src="docs/bilder/himmel-schnee.webp" alt="Verschneite Hügel, Schneeflocken und ein Haus mit rauchendem Schornstein"> | <img src="docs/bilder/himmel-weihnachten.webp" alt="Klare Nacht mit Vollmond, ein Tannenbaum trägt eine Lichterkette"> |
+## Was drinsteckt
 
-## Funktionen
+<p align="center">
+  <img src="docs/bilder/tage.webp" width="404" alt="Tag für Tag: Tagesliste mit aufgeklappten Stunden">
+  <img src="docs/bilder/radar.webp" width="404" alt="Regenradar: Schauer auf der Karte rund um Berlin">
+  <img src="docs/bilder/instrumente.webp" width="404" alt="Lebendige Messwerte: Windkompass, Mondphase und Sonnenbogen">
+  <img src="docs/bilder/luft.webp" width="404" alt="Luftqualität: Index 48, mäßig, mit Schadstoffen und Karte">
+  <img src="docs/bilder/gesundheit.webp" width="404" alt="UV und Pollen: UV-Index 7, dazu starker Gräserpollenflug">
+  <img src="docs/bilder/balkon.webp" width="404" alt="Balkonkraftwerk: aktuelle Leistung und Ertrag des Tages">
+</p>
 
-- **Ortssuche** nach Name oder Postleitzahl, per Standort und mit gemerkten Orten
-- **Auf einen Blick:** Regen, passende Kleidung, beste Zeit draußen und Hinweise auf Wind, Frost oder Hitze
-- **Vorhersage** für die nächsten Tage. Ein Klick auf einen Tag klappt seine Stunden auf.
-- **Regenradar** im Umkreis von 100 km und **Wetterwarnungen** des Deutschen Wetterdienstes
-- **Messwerte** der nächsten Station mit strömendem Windkompass, Sonnenbogen und Mond in seiner echten Phase, auch als Tabelle, JSON oder CSV
-- **Luftqualität** mit Karte und Verlauf über 24 Stunden, dazu **UV-Index und Pollenflug**
-- **Balkonkraftwerk:** geschätzter Ertrag, passend zu Leistung, Ausrichtung, Neigung und Schatten
-- **Rückblick** auf die letzten 30 Tage und Ausblick auf die nächsten 7 Tage
-- **Teilen-Link** zu jedem Ort, helles und dunkles Design
+**Und außerdem:**
 
-## Ein Blick in die App
+- **Wetterwarnungen** des Deutschen Wetterdienstes
+- **Tipps für den Tag:** Regen, passende Kleidung und die beste Zeit draußen
+- **Rückblick** auf die letzten 30 Tage, Ausblick auf die nächsten 7
+- **Orte** suchen, merken und als Link teilen
+- **Helles und dunkles Design**
+- **Rohdaten** der Messstation als Tabelle, JSON oder CSV
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/bilder/uebersicht-dunkel.webp">
-  <img src="docs/bilder/uebersicht.webp" alt="Startseite mit Landschaft, Temperaturkurve und Tipps für den Tag">
-</picture>
+## Auf dem iPhone
 
-| Tage und Regenradar | Messwerte |
-|---|---|
-| <img src="docs/bilder/tage.webp" alt="Tagesliste mit aufgeklappten Stunden, daneben das Regenradar um Berlin"> | <picture><source media="(prefers-color-scheme: dark)" srcset="docs/bilder/messwerte-dunkel.webp"><img src="docs/bilder/messwerte.webp" alt="Kacheln für Wind, Sonne, Mond, Luftfeuchte, Luftdruck, Niederschlag und Sichtweite"></picture> |
-
-| Luftqualität | Rückblick |
-|---|---|
-| <img src="docs/bilder/luft.webp" alt="Luftqualitätsindex mit Schadstoffen und Karte"> | <img src="docs/bilder/verlauf.webp" alt="Temperaturverlauf mit Reitern für Niederschlag, Sonne, Luftdruck und Wind"> |
-
-| UV-Index und Pollen | Balkonkraftwerk |
-|---|---|
-| <img src="docs/bilder/gesundheit.webp" alt="UV-Index mit Empfehlung und Pollenflug nach Arten"> | <img src="docs/bilder/balkon.webp" alt="Aktuelle Leistung, Tagesertrag und beste Zeit für die Waschmaschine"> |
-
-## Auf dem iPhone installieren
+<img src="docs/bilder/iphone.webp" alt="Auf dem iPhone wie eine echte App: Startseite und Tagesliste auf zwei iPhones">
 
 1. [Die App](https://rickifritti.github.io/WetterWebApp/) in Safari öffnen.
 2. Auf **Teilen** tippen und **Zum Home-Bildschirm** wählen.
 3. Mit **Hinzufügen** bestätigen.
 
-Danach startet sie im Vollbild mit eigenem Icon. Mit dem Knopf **Neigen** erlaubst du, dass die Landschaft auf Bewegungen des iPhones reagiert.
-
-<p>
-  <img src="docs/bilder/iphone-start.webp" width="30%" alt="Startseite auf dem iPhone">
-  <img src="docs/bilder/iphone-tage.webp" width="30%" alt="Die nächsten Tage auf dem iPhone">
-  <img src="docs/bilder/iphone-messwerte.webp" width="30%" alt="Messwerte auf dem iPhone">
-</p>
+Danach startet sie im Vollbild mit eigenem Icon. Tippe auf **Neigen**, dann bewegt sich die Landschaft mit dem iPhone.
 
 ## Auf den eigenen Webserver bringen
 
@@ -116,7 +101,8 @@ Die Schrift [Figtree](https://github.com/erikdkennedy/figtree) liegt im Ordner `
 
 Gemerkte Orte und die Angaben zum Balkonkraftwerk bleiben im Browser gespeichert. Die Neigung des Handys wird nur für die Bewegung der Landschaft genutzt und nirgendwohin gesendet. Suchbegriffe und Koordinaten gehen an die oben genannten Dienste, damit sie die passenden Daten liefern können. Es gibt kein Tracking und keine Cookies. Die App unter `github.io` liegt bei GitHub, Karten und MapLibre kommen von OpenFreeMap und jsDelivr. Diese Anbieter sehen wie bei jeder Website deine IP-Adresse.
 
-## Bekannte Grenzen
+<details>
+<summary><b>Bekannte Grenzen</b></summary>
 
 - UV-Index und Pollen sind berechnet, nicht vor Ort gemessen. Hasel und einige andere Pollenarten fehlen.
 - Nicht jede Station misst alles. An manchen Orten, zum Beispiel in Münster, fehlen Sonnenstunden und Einstrahlung. Das Balkonkraftwerk beginnt dort erst mit dem nächsten Tag.
@@ -124,7 +110,9 @@ Gemerkte Orte und die Angaben zum Balkonkraftwerk bleiben im Browser gespeichert
 - Der Ertrag des Balkonkraftwerks ist eine Schätzung.
 - Bei Unwetter gelten die amtlichen Warnungen auf [dwd.de](https://www.dwd.de/warnungen).
 
-Die Bilder zeigen die echte App mit erfundenen Wetterdaten. Karten: OpenFreeMap, © OpenMapTiles, Daten von OpenStreetMap.
+</details>
+
+Die Bilder zeigen Ausschnitte der echten App mit erfundenen Wetterdaten. Karten: OpenFreeMap, © OpenMapTiles, Daten von OpenStreetMap.
 
 ## Lizenz
 
