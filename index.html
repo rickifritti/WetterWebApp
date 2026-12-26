@@ -683,8 +683,10 @@ function flaeche(){
   for(const c of[$('sky'),$('fall')]){c.width=w*q;c.height=H0*q;c.getContext('2d').setTransform(q,0,0,q,0,0)}
   G={w,h:H0,sc,ox:w-1200*sc,oy:s.bottom-h.top-420*sc,wide:clamp(w/1000,.55,1.3)};G.hy=G.oy+262*sc;
 }
-function himmel(){
-  ZZ=ziel();if(!Z||still)Z={...ZZ};if(!G)flaeche();land();cancelAnimationFrame(raf);uhr=performance.now();bild(uhr);
+/* Setzt nur das Ziel, gezeichnet wird in der laufenden Schleife. Beim Abspielen kommt der Aufruf in jedem Bild:
+   Würde er die Schleife neu starten, stünde der Hintergrund still. Sofort gezeichnet wird nur nach einer Größenänderung. */
+function himmel(sofort){
+  ZZ=ziel();if(!G)flaeche();if(!Z||still){Z={...ZZ};land()}if(raf&&!sofort)return;cancelAnimationFrame(raf);bild(performance.now());
 }
 function land(){
   for(const p of LAND){const k=p.dataset.c;p.setAttribute('fill',col(k==='win'?mix([93,127,150],[255,214,107],Z.lit):Z[k]))}
@@ -1250,7 +1252,7 @@ $('days').onclick=e=>{const b=e.target.closest('.day');if(!b)return;day=day===b.
 if(matchMedia('(hover:hover)').matches&&!still){let k=null;const weg=()=>{k?.style.removeProperty('--mx');k?.style.removeProperty('--my');k=null};$('main').addEventListener('pointermove',e=>{const c=e.target.closest('.card,.m,#charts');if(c!==k)weg();if(!c)return;k=c;const b=c.getBoundingClientRect();c.style.setProperty('--mx',e.clientX-b.left+'px');c.style.setProperty('--my',e.clientY-b.top+'px')},{passive:true});$('main').addEventListener('pointerleave',weg)}
 let rz=0,ww=innerWidth;addEventListener('resize',()=>{clearTimeout(rz);rz=setTimeout(()=>{if(innerWidth===ww)return;ww=innerWidth;if(D){dayList(days());frame();drawAll()}neuMessen()},150)});
 /* Kopfbereich neu vermessen, wenn sich seine Größe ändert, etwa durch gemerkte Orte */
-const neuMessen=()=>{flaeche();if(D)ridge();himmel()};let gr='';new ResizeObserver(()=>{const h=$('hero'),k=h.offsetWidth+'x'+h.offsetHeight;if(k!==gr){gr=k;neuMessen()}}).observe($('hero'));
+const neuMessen=()=>{flaeche();if(D)ridge();himmel(true)};let gr='';new ResizeObserver(()=>{const h=$('hero'),k=h.offsetWidth+'x'+h.offsetHeight;if(k!==gr){gr=k;neuMessen()}}).observe($('hero'));
 const stale=()=>{if(!document.hidden&&Date.now()-loadedAt>6e5)load(false)};
 setInterval(stale,6e4);
 /* MapLibre bricht beim Abspielen überholte Radarbilder ab, das ist kein Fehler */
