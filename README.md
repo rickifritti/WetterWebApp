@@ -1,42 +1,39 @@
 <div align="center">
 
-<img src="icon-180.png" width="96" alt="App-Icon">
+<img src="icon-180.png" width="96" alt="App-Icon: Kuh mit gelbem Regenhut">
 
-# WetterWebApp
+# Moodicator
 
-**Das Wetter für Deutschland als Landschaft, durch die du reisen kannst.**<br>Vorhersage, Regenradar, Warnungen und Luftqualität direkt im Browser. Ohne Konto, ohne Werbung.
+**Die Wetter-App mit Kühen.**<br>Berta, Hilde und Kalb Flecki stehen auf der Wiese und ziehen an, was das Wetter verlangt.
 
 ### [▶ App öffnen](https://rickifritti.github.io/WetterWebApp/)
 
 [iPhone](#auf-dem-iphone) · [Selbst hosten](#auf-den-eigenen-webserver-bringen) · [Datenquellen](#datenquellen) · [Versionen](https://github.com/rickifritti/WetterWebApp/releases)
 
-<a href="https://rickifritti.github.io/WetterWebApp/"><img src="docs/bilder/zeitreise.webp" alt="Der Regler wandert über den Hügel: Die Sonne geht unter, der Mond zieht vorbei, nach einem sonnigen Morgen kommt ein Gewitter"></a>
+<img src="docs/bilder/outfits.jpg" alt="Dieselbe Wiese bei Sonne, Regen, Schnee und Sturm, die Kühe tragen jeweils das passende Outfit">
 
 </div>
 
-## Die Landschaft ist die Vorhersage
+## Was die Kühe tragen
 
-Die leuchtende Kante des Hügels ist die Temperatur der nächsten 24 Stunden. Zieh darüber und reise durch den Tag, oder lass ihn mit **24 Stunden abspielen** von allein ablaufen.
+| Wetter | Outfit |
+| --- | --- |
+| Sonne | Sonnenbrille, ab 27° mit Strohhut |
+| Regen und Gewitter | Gelber Regenhut und Gummistiefel |
+| Schnee und Kälte | Pudelmütze und Schal |
+| Hagel | Kochtopf |
+| Sturm | Fliegerbrille |
+| Nebel | Stirnlampe |
+| Nacht | Schlafmütze |
 
-Was du siehst, passt zum Wetter: Die Windräder drehen sich so schnell, wie der Wind weht, der Mond hat seine echte Phase, und nachts geht im Haus das Licht an.
+Zieh Flecki über die Wiese und reise durch die nächsten 24 Stunden, die Herde zieht sich dabei um. Tippst du eine Kuh an, muht sie. Unter **Outfits** kannst du alles anprobieren.
 
-<img src="docs/bilder/wetterlagen.webp" alt="Dieselbe Landschaft bei Gewitter, Schnee, in der Weihnachtsnacht mit Vollmond und bei Sonnenuntergang">
+Die **Kuh-Laune** zeigt als Milchflasche, wie gut die Herde drauf ist: 100 % bei trockenem, mildem Wetter, Abzug gibt es für alles, was eine Kuh stört.
 
-Alle Wetterlagen kannst du unter **Himmel testen** am Seitenende durchschalten.
+## Was sonst drinsteckt
 
-## Was drinsteckt
-
-<p align="center">
-  <img src="docs/bilder/tage.webp" width="404" alt="Tag für Tag: Tagesliste mit aufgeklappten Stunden">
-  <img src="docs/bilder/radar.webp" width="404" alt="Regenradar: Schauer auf der Karte rund um Berlin">
-  <img src="docs/bilder/instrumente.webp" width="404" alt="Lebendige Messwerte: Windkompass, Mondphase und Sonnenbogen">
-  <img src="docs/bilder/luft.webp" width="404" alt="Luftqualität: Index 48, mäßig, mit Schadstoffen und Karte">
-  <img src="docs/bilder/gesundheit.webp" width="404" alt="UV und Pollen: UV-Index 7, dazu starker Gräserpollenflug">
-  <img src="docs/bilder/balkon.webp" width="404" alt="Balkonkraftwerk: aktuelle Leistung und Ertrag des Tages">
-</p>
-
-**Und außerdem:**
-
+- **Vorhersage** für die nächsten Tage mit Stundenwerten, **Regenradar** und aktuelle **Messwerte**
+- **Luftqualität, UV-Index und Pollenflug**
 - **Wetterwarnungen** des Deutschen Wetterdienstes
 - **Tipps für den Tag:** Regen, passende Kleidung und die beste Zeit draußen
 - **Rückblick** auf die letzten 30 Tage, Ausblick auf die nächsten 7
@@ -46,13 +43,11 @@ Alle Wetterlagen kannst du unter **Himmel testen** am Seitenende durchschalten.
 
 ## Auf dem iPhone
 
-<img src="docs/bilder/iphone.webp" alt="Auf dem iPhone wie eine echte App: Startseite und Tagesliste auf zwei iPhones">
-
 1. [Die App](https://rickifritti.github.io/WetterWebApp/) in Safari öffnen.
 2. Auf **Teilen** tippen und **Zum Home-Bildschirm** wählen.
 3. Mit **Hinzufügen** bestätigen.
 
-Danach startet sie im Vollbild mit eigenem Icon. Tippe auf **Neigen**, dann bewegt sich die Landschaft mit dem iPhone.
+Danach startet sie im Vollbild mit eigenem Icon. Tippe auf **Neigen**, dann bewegt sich die Landschaft mit dem iPhone und die Kühe schauen mit.
 
 ## Auf den eigenen Webserver bringen
 
@@ -95,25 +90,22 @@ Jeder Push auf `main`, der die App ändert, aktualisiert auch die Seite auf GitH
 | Postleitzahlen | [Nominatim](https://nominatim.org), © OpenStreetMap-Mitwirkende |
 | Karten | [OpenFreeMap](https://openfreemap.org), © OpenStreetMap-Mitwirkende, dargestellt mit [MapLibre](https://maplibre.org) |
 
-Die Schrift [Figtree](https://github.com/erikdkennedy/figtree) liegt im Ordner `fonts` (SIL Open Font License) und wird nicht von Google geladen. MapLibre kommt von jsDelivr. Die Pollenstufen folgen den [Belastungsklassen von MeteoSchweiz](https://www.meteoschweiz.admin.ch/dam/jcr:5a46f08a-68a1-413c-9718-821e27540b27/Belastungsklassen-allergener-Pollenarten_D.pdf).
+Die Schriften [Figtree](https://github.com/erikdkennedy/figtree) und [Bagel Fat One](https://github.com/JAMO-TYPEFACE/BagelFat) liegen im Ordner `fonts` (SIL Open Font License) und werden nicht von Google geladen. MapLibre kommt von jsDelivr. Die Pollenstufen folgen den [Belastungsklassen von MeteoSchweiz](https://www.meteoschweiz.admin.ch/dam/jcr:5a46f08a-68a1-413c-9718-821e27540b27/Belastungsklassen-allergener-Pollenarten_D.pdf).
 
 ## Datenschutz
 
-Gemerkte Orte und die Angaben zum Balkonkraftwerk bleiben im Browser gespeichert. Die Neigung des Handys wird nur für die Bewegung der Landschaft genutzt und nirgendwohin gesendet. Suchbegriffe und Koordinaten gehen an die oben genannten Dienste, damit sie die passenden Daten liefern können. Es gibt kein Tracking und keine Cookies. Die App unter `github.io` liegt bei GitHub, Karten und MapLibre kommen von OpenFreeMap und jsDelivr. Diese Anbieter sehen wie bei jeder Website deine IP-Adresse.
+Gemerkte Orte bleiben im Browser gespeichert. Die Neigung des Handys wird nur für die Bewegung der Landschaft genutzt und nirgendwohin gesendet. Suchbegriffe und Koordinaten gehen an die oben genannten Dienste, damit sie die passenden Daten liefern können. Es gibt kein Tracking und keine Cookies. Die App unter `github.io` liegt bei GitHub, Karten und MapLibre kommen von OpenFreeMap und jsDelivr. Diese Anbieter sehen wie bei jeder Website deine IP-Adresse.
 
 <details>
 <summary><b>Bekannte Grenzen</b></summary>
 
 - UV-Index und Pollen sind berechnet, nicht vor Ort gemessen. Hasel und einige andere Pollenarten fehlen.
-- Nicht jede Station misst alles. An manchen Orten, zum Beispiel in Münster, fehlen Sonnenstunden und Einstrahlung. Das Balkonkraftwerk beginnt dort erst mit dem nächsten Tag.
+- Nicht jede Station misst alles. An manchen Orten, zum Beispiel in Münster, fehlen Sonnenstunden und Einstrahlung.
 - Die Luftqualität ist in einem Raster von rund 10 km berechnet. Direkt an großen Straßen kann die Luft schlechter sein.
-- Der Ertrag des Balkonkraftwerks ist eine Schätzung.
 - Bei Unwetter gelten die amtlichen Warnungen auf [dwd.de](https://www.dwd.de/warnungen).
 
 </details>
 
-Die Bilder zeigen Ausschnitte der echten App mit erfundenen Wetterdaten. Karten: OpenFreeMap, © OpenMapTiles, Daten von OpenStreetMap.
-
 ## Lizenz
 
-[MIT](LICENSE). Die Schrift Figtree steht unter der [SIL Open Font License](fonts/OFL.txt).
+[MIT](LICENSE). Die Schriften stehen unter der SIL Open Font License ([Figtree](fonts/OFL.txt), [Bagel Fat One](fonts/OFL-BagelFatOne.txt)).
